@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Encrypted submission portal for xMindOv3rMayheMx creative network.">
+  <title>SYNAPSE // xMindOv3rMayheMx</title>
+
+  <style>
+    :root {
+      --obsidian: #050505;
+      --cyan: #00F5FF;
+      --amber: #FF8C00;
+      --slate: #1A1A1A;
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+    }
+
+    body {
+      background: var(--obsidian);
+      color: var(--cyan);
+      font-family: 'Courier New', monospace;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    #terminal {
+      width: 90%;
+      max-width: 700px;
+      border: 1px solid #333;
+      padding: 40px;
+      background: rgba(10, 10, 10, 0.95);
+      box-shadow: 0 0 30px rgba(0,245,255,0.08);
+      position: relative;
+    }
+
+    #terminal::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: var(--amber);
+      box-shadow: 0 0 15px var(--amber);
+    }
+
+    .mvm {
+      color: var(--amber);
+      letter-spacing: 3px;
+      font-size: 0.8rem;
+      margin-bottom: 10px;
+      opacity: 0.8;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      margin: 0 0 20px 0;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      animation: glitch 2s linear infinite;
+    }
+
+    p {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: #888;
+      text-transform: uppercase;
+    }
+
+    @keyframes glitch {
+      0% { text-shadow: 1px 0 var(--amber); }
+      50% { text-shadow: -1px 0 var(--cyan); }
+      100% { text-shadow: 1px 0 var(--amber); }
+    }
+
+    form {
+      margin-top: 30px;
+    }
+
+    label {
+      display: none;
+    }
+
+    input, textarea {
+      background: var(--slate);
+      border: 1px solid #333;
+      color: var(--amber);
+      width: 100%;
+      font-size: 1rem;
+      padding: 12px;
+      margin-bottom: 15px;
+      outline: none;
+      box-sizing: border-box;
+    }
+
+    input:focus, textarea:focus {
+      border-color: var(--cyan);
+    }
+
+    .btn {
+      background: none;
+      border: 1px solid var(--cyan);
+      color: var(--cyan);
+      padding: 15px 30px;
+      cursor: pointer;
+      transition: 0.3s;
+      width: 100%;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .btn:hover {
+      background: var(--cyan);
+      color: var(--obsidian);
+      box-shadow: 0 0 20px var(--cyan);
+    }
+
+    .footer-note {
+      font-size: 0.6rem;
+      margin-top: 20px;
+      color: #444;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 500px) {
+      #terminal {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="terminal">
+    <div class="mvm">xMindOv3rMayheMx // PROTOCOL // ENCRYPTED</div>
+
+    <h1>SYNAPSE TERMINAL</h1>
+
+    <p>&gt; The code is binary. The demons are human.</p>
+    <p>&gt; Project status: [Vetting founding receptors]</p>
+
+    <form action="https://formspree.io/f/meeldwkz" method="POST">
+
+      <!-- Spam Protection -->
+      <input type="text" name="_gotcha" style="display:none">
+
+      <!-- Optional Redirect (replace with real URL after publish) -->
+      <!-- <input type="hidden" name="_redirect" value="https://yourdomain.com/thank-you.html"> -->
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="[EMAIL_ADDRESS]" required>
+
+      <label for="craft">Primary Craft</label>
+      <input type="text" id="craft" name="craft" placeholder="[PRIMARY_CRAFT: ART / MUSIC / PROSE / DEV]" required>
+
+      <label for="demon">Creative Drive</label>
+      <textarea id="demon" name="demon" rows="3" placeholder="[DESCRIBE THE DEMON: WHAT DRIVES YOUR CRAFT?]"></textarea>
+
+      <button type="submit" class="btn">INITIALIZE CONNECTION</button>
+
+    </form>
+
+    <div class="footer-note">
+      No artificial intelligence permitted within the tank.
+    </div>
+  </div>
+
+</body>
+</html>
